@@ -62,7 +62,7 @@ leave feedback.
 ### Client-C
 
 Professional athlete, female, very frequent client. She has a great knowledge of  
-tech and uses a variety of services provided by Mindful Massage. As a user of
+tech and uses a variety of services provided by Mindful Massage. As a user of  
 various therapies, has a lot to offer in the way of reviews. Her bookings do  
 not appear to have any regularity to them so she needs to know when there is  
 available space for her. She has a fairly busy schedule so quick access to this  
