@@ -10,7 +10,7 @@ fairly neutral colour scheme throughout the business premises apart from the odd
 flash of a select few colours to bring a focal point to some rooms.  
 Has been in business a long time and is hoping to move his booking system to a  
 digital platform, provide a visually pleasing site for his potential clientele,  
-allow reviews to be posted and viewed, and provide general contact
+allow reviews to be posted and viewed, and provide general contact  
 information/methods for all enquiries.
 
 Occupation: Massage Therapist, Business Owner
@@ -55,8 +55,8 @@ only time she needs to contact Liana at the moment.
 Manual labourer, male, with bad shoulder and wrist pains. Semi-skilled with tech  
 but has trouble with fine dexterity due to his occupation. Makes bookings as and  
 when needed. Knows the treatment he needs and how much it costs, his visits to  
-the site will be purely to make the booking as easily as he can. Rates the
-services provided by Mindful Massage very highly and would like to be able to
+the site will be purely to make the booking as easily as he can. Rates the  
+services provided by Mindful Massage very highly and would like to be able to  
 leave feedback.
 
 ### Client-C
