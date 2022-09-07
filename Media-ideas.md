@@ -1,1 +1,7 @@
-Photo by Pixabay: https://www.pexels.com/photo/balance-ground-relaxation-rock-balancing-268020/
+- Photo by Pixabay: https://www.pexels.com/photo/balance-ground-relaxation-rock-balancing-268020/
+- Photo by Darina Belonogova: https://www.pexels.com/photo/gray-and-white-stone-on-top-of-white-book-8789757/
+- Photo by Yan Krukov: https://www.pexels.com/photo/a-therapist-massaging-a-foot-5793902/
+- Photo by Cup of  Couple: https://www.pexels.com/photo/dispenser-pump-and-body-wash-sponge-8015781/
+- Photo by Scott Webb: https://www.pexels.com/photo/red-plant-on-white-pot-1048036/
+- Photo by Karolina Grabowska: https://www.pexels.com/photo/natural-bathroom-accessories-hanging-on-wall-4210310/
+- Photo by Elina Fairytale: https://www.pexels.com/photo/incense-and-white-candles-on-a-stool-3865712/
