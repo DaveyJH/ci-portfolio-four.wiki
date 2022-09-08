@@ -5,3 +5,14 @@
 - Photo by Scott Webb: https://www.pexels.com/photo/red-plant-on-white-pot-1048036/
 - Photo by Karolina Grabowska: https://www.pexels.com/photo/natural-bathroom-accessories-hanging-on-wall-4210310/
 - Photo by Elina Fairytale: https://www.pexels.com/photo/incense-and-white-candles-on-a-stool-3865712/
+- Photo by Hamid Tajik: https://www.pexels.com/photo/bearded-man-with-trendy-hairstyle-touching-neck-5465330/
+- Photo by Taco Fleur: https://www.pexels.com/photo/man-holding-kettlebells-2780318/
+- Photo by Sandra Muralha: https://www.pexels.com/photo/man-with-beard-in-the-water-5201349/
+- Photo by Anna Tarazevich: https://www.pexels.com/photo/shirtless-man-covering-his-face-with-his-hand-5155738/
+- Photo by Thirdman: https://www.pexels.com/photo/photo-of-a-handsome-man-looking-at-the-camera-7237043/
+- Photo by EKATERINA  BOLOVTSOVA: https://www.pexels.com/photo/a-woman-applying-cosmetic-product-on-hand-6976893/
+- Photo by ANTONI SHKRABA: https://www.pexels.com/photo/a-masseuse-stretching-a-woman-s-arms-4599425/
+- Photo by Olha Ruskykh: https://www.pexels.com/photo/woman-in-black-tank-top-with-pink-flower-on-her-lips-6279567/
+- Photo by Anna Tarazevich: https://www.pexels.com/photo/woman-holding-a-frangipani-flower-5846855/
+- Photo by Olha Ruskykh: https://www.pexels.com/photo/woman-in-black-tank-top-with-pink-rose-on-ear-6279569/
+- Photo by Olha Ruskykh: https://www.pexels.com/photo/a-woman-beside-green-leaves-6279543/
