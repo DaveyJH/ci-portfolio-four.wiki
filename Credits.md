@@ -1,0 +1,1 @@
+- Square images https://stackoverflow.com/questions/23400232/force-bootstrap-responsive-image-to-be-square
