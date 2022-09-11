@@ -16,6 +16,8 @@
 - Photo by Anna Tarazevich: https://www.pexels.com/photo/woman-holding-a-frangipani-flower-5846855/
 - Photo by Olha Ruskykh: https://www.pexels.com/photo/woman-in-black-tank-top-with-pink-rose-on-ear-6279569/
 - Photo by Olha Ruskykh: https://www.pexels.com/photo/a-woman-beside-green-leaves-6279543/
+- Photo by S Migaj: https://www.pexels.com/photo/a-person-sitting-on-wooden-planks-across-the-lake-scenery-747964/
+
 - Photo by Taco Fleur: https://www.pexels.com/photo/blue-sky-cavemantraining-fitness-kettlebell-2058069/
 - Photo by Taco Fleur: https://www.pexels.com/photo/cavemantraining-kettlebell-kettlebells-overhead-682097/
 - Photo by Taco Fleur: https://www.pexels.com/photo/cavemantraining-kettlebell-kettlebells-rio-chillar-682098/
