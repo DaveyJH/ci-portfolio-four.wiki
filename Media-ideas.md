@@ -20,3 +20,4 @@
 - Photo by Taco Fleur: https://www.pexels.com/photo/cavemantraining-kettlebell-kettlebells-overhead-682097/
 - Photo by Taco Fleur: https://www.pexels.com/photo/cavemantraining-kettlebell-kettlebells-rio-chillar-682098/
 - Photo by Anna Tarazevich: https://www.pexels.com/photo/a-massage-therapist-massaging-a-client-s-back-6560304/
+- Photo by Pixabay: https://www.pexels.com/photo/ball-beach-clouds-glass-219874/
