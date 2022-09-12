@@ -1,1 +1,3 @@
 - Square images https://stackoverflow.com/questions/23400232/force-bootstrap-responsive-image-to-be-square
+- General development of CBVs https://github.com/Gareth-McGirr/Portfolio-Project-4-SizzleAndSteak
+- Daisy
