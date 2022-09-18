@@ -16,6 +16,7 @@
 - Photo by Anna Tarazevich: https://www.pexels.com/photo/woman-holding-a-frangipani-flower-5846855/
 - Photo by Olha Ruskykh: https://www.pexels.com/photo/woman-in-black-tank-top-with-pink-rose-on-ear-6279569/
 - Photo by Olha Ruskykh: https://www.pexels.com/photo/a-woman-beside-green-leaves-6279543/
+- Photo by Josh Hild: https://www.pexels.com/photo/photo-of-person-sitting-during-golden-hour-3363426/
 - Photo by Quang Nguyen Vinh: https://www.pexels.com/photo/photo-of-a-boat-on-a-river-2178175/
 - Photo by S Migaj: https://www.pexels.com/photo/a-person-sitting-on-wooden-planks-across-the-lake-scenery-747964/
 - Photo by Monstera: https://www.pexels.com/photo/woman-touching-gentle-flowers-in-water-6621224/
