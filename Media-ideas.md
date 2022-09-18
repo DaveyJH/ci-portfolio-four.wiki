@@ -31,3 +31,4 @@
 - Photo by Daniel Jøshua: https://www.pexels.com/photo/picturesque-sunset-sky-over-exotic-trees-4122240/
 - Photo by Bri Schneiter: https://www.pexels.com/photo/calm-body-of-lake-between-mountains-346529/
 - Photo by Stephan Seeber: https://www.pexels.com/photo/scenic-view-of-mountains-during-dawn-1261728/
+- Photo by Josh Hild: https://www.pexels.com/photo/photo-of-person-riding-kayak-2422463/
