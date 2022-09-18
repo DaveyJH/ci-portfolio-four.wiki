@@ -27,3 +27,4 @@
 - Photo by Quang Nguyen Vinh: https://www.pexels.com/photo/stacked-stones-2171464/
 - Photo by Quang Nguyen Vinh: https://www.pexels.com/photo/pyramids-of-stones-in-water-splashes-5041931/
 - Photo by Daniel Jøshua: https://www.pexels.com/photo/picturesque-sunset-sky-over-exotic-trees-4122240/
+- Photo by Bri Schneiter: https://www.pexels.com/photo/calm-body-of-lake-between-mountains-346529/
