@@ -34,3 +34,4 @@
 - Photo by Josh Hild: https://www.pexels.com/photo/photo-of-person-riding-kayak-2422463/
 - Photo by Todd Trapani: https://www.pexels.com/photo/sunray-through-trees-1420440/
 - Photo by imustbedead  : https://www.pexels.com/photo/silhouette-of-man-holding-camera-during-night-time-10777217/
+- Photo by Karolina Grabowska: https://www.pexels.com/photo/set-of-cosmetic-supplies-near-decorative-leaves-in-vase-on-marble-shelf-4202325/
